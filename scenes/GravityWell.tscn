@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://cgp5ap4lw6236"]
+
+[ext_resource type="Script" uid="uid://be42rs4utu58i" path="res://scenes/gravity_well.gd" id="1_2p5qd"]
+[ext_resource type="Script" uid="uid://culg035jumglo" path="res://scenes/CelestialBody.gd" id="2_2p5qd"]
+
+[node name="GravityWell" type="Node2D" unique_id=149295242]
+script = ExtResource("1_2p5qd")
+gravity = 10.0
+
+[node name="Star" type="Node2D" parent="." unique_id=1437373953]
+position = Vector2(106, 104)
+script = ExtResource("2_2p5qd")
+mass = 10000.0
+metadata/mass = 100
+
+[node name="Polygon2D" type="Polygon2D" parent="Star" unique_id=279815065]
+color = Color(1, 1, 0.09019608, 1)
+offset = Vector2(-35, 40)
+polygon = PackedVector2Array(34, -59, 51, -29, 23, -29)
+
+[node name="Asteroid" type="Node2D" parent="." unique_id=898061102]
+position = Vector2(400, 105)
+script = ExtResource("2_2p5qd")
+mass = 12146.749
+velocity = Vector2(100, 100)
+
+[node name="Polygon2D" type="Polygon2D" parent="Asteroid" unique_id=448705579]
+polygon = PackedVector2Array(13, -6, -3, 5, -3, 5, -3, 5, 2, -9)
